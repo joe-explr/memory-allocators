@@ -1,0 +1,22 @@
+# Compiled objects & libraries
+*.o
+*.a
+*.so
+*.out
+
+# Debug symbol bundles (macOS)
+*.dSYM/
+
+# Compiled test / scratch binaries (no extension)
+tmalloc/tmalloc_test
+tmalloc/tmalloc_test_asan
+tmalloc/tmalloc_test_tsan
+tmalloc/t_tsan_small
+
+# Sanitizer / tool output
+tmalloc/tsan_out.txt
+
+# Editor / OS cruft
+.DS_Store
+.vscode/
+*.swp
